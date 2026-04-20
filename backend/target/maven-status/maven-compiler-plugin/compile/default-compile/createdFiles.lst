@@ -1,0 +1,9 @@
+com\erp\controller\ProductController.class
+com\erp\repository\ProductRepository.class
+com\erp\security\JwtUtil.class
+com\erp\security\SecurityConfig.class
+com\erp\model\Product.class
+com\erp\ErpSystemApplication.class
+com\erp\repository\UserRepository.class
+com\erp\controller\AuthController.class
+com\erp\model\User.class
